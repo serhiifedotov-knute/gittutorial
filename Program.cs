@@ -4,3 +4,16 @@ public class Program{
         Console.WriteLine("Hello world");
     }
 }
+
+class Card{
+
+}
+
+class Deck{
+
+    public List<Card> cards;
+
+    public void Shuffle(){
+
+    }
+}

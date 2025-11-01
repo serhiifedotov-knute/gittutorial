@@ -5,6 +5,7 @@ public class Program{
     }
 }
 
+
 abstract class CardGame{
     
     public abstract void StartGame(){
@@ -12,10 +13,18 @@ abstract class CardGame{
     }
 }
 
-class Deck{
+class Card{
+
 
 }
 
-class Card{
-    
+class Deck{
+
+
+    public List<Card> cards;
+
+    public void Shuffle(){
+
+    }
+
 }

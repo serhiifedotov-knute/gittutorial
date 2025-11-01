@@ -9,7 +9,7 @@ public class Program{
 abstract class CardGame{
     
     public abstract void StartGame(){
-
+        Console.WriteLine("junior bug");
     }
 }
 

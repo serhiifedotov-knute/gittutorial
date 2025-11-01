@@ -44,3 +44,13 @@ git diff
 ```
 git checkout 7b13187
 ```
+
+Для того щоб повернутися на master
+```
+git checkout master
+```
+
+Створити власну гілку (branch)
+```
+git branch feature/card-game
+```

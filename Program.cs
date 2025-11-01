@@ -4,3 +4,18 @@ public class Program{
         Console.WriteLine("Hello world");
     }
 }
+
+abstract class CardGame{
+    
+    public abstract void StartGame(){
+
+    }
+}
+
+class Deck{
+
+}
+
+class Card{
+    
+}

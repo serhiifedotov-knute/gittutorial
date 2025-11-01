@@ -54,3 +54,9 @@ git checkout master
 ```
 git branch feature/card-game
 ```
+
+
+Для того щоб поєданти версіі
+```
+git merge "назва гілки"
+```
